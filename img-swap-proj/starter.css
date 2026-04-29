@@ -1,0 +1,73 @@
+/* Noah Hansel */
+/* 4/29/2026 */
+/* JS Image Swap Project */
+
+
+/* Reset rule */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Define CSS variables */
+:root {
+  --font-size: 16px;
+  --aquamarine: rgb(127, 255, 212);
+  --white: #fff;
+}
+
+#model-frame {
+  width: 450px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.3 ease;
+}
+
+body {
+  align-items: center;
+  justify-items: center;
+  gap: 20px;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 5px;
+  display: grid;
+  grid-auto-rows: 150px;
+  grid-template-areas: 
+  ". . . ."
+  ". image image ."
+  ". image image ."
+  ". image image ."
+  ". image image ."
+  ". . . .";
+}
+
+.image-container {
+  justify-items: center;
+  gap: 20px;
+  background-color: lightgray;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 5px;
+  display: grid;
+  grid-area: image;
+}
+
+#model-frame:hover {
+  transform: scale(1.02);
+}
+
+h2 {
+  margin: 0;
+  color: black;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 1.2rem;
+}
+
+
+
